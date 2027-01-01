@@ -12,4 +12,6 @@ const routes = [
   ['/posts',Posts],['/posts/:itemId/write',Posts],['/posts/:postId',Posts]
 ].map(([path,component])=>({path,component}))
 const router=createRouter({history:createWebHashHistory(),routes,scrollBehavior:()=>({top:0})})
-createApp(App).use(createPinia()).use(router).mount('#app')
+// Canvas labels need fonts to be ready on their first draw.
+const fonts = ['Inter','SUIT'].map(f => document.fonts.load('400 16px '+f, '온도 123'))
+Promise.allSettled(fonts).then(()=>createApp(App).use(createPinia()).use(router).mount('#app'))

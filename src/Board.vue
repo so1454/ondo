@@ -65,7 +65,7 @@ watch(stats,()=>ai.value='')
 <button class="sector" v-for="([field,count],i) in stats.groups.slice(0,6)" :key="field" @click="choose(field)">
 <span><component :is="icons[field]||Layers" :size="20"/>{{field}}</span>
 <span>{{num(count)}}건</span><span>{{money(dataRows.filter(j=>j.field===field).reduce((n,j)=>n+j.salary,0)/count)}}만원</span>
-<span><i><u :style="{width:count/stats.groups[0][1]*100+'%',background:i?'#d4d7e2':'#695de8'}"></u></i>{{(Math.round(1000*count/dataRows.length)/10).toFixed(1)}}%</span>
+<span><i><u :style="{width:count/stats.groups[0][1]*100+'%',background:i?'#d4d7e2':'#3867E8'}"></u></i>{{(Math.round(1000*count/dataRows.length)/10).toFixed(1)}}%</span>
 </button></div>
 </div>
 <aside>
