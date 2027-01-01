@@ -15,7 +15,7 @@ from sqlalchemy import create_engine, MetaData, Table, Column, Integer, Text, Fo
 ROOT = Path(__file__).resolve().parent
 load_dotenv(ROOT / ".env")
 SOURCE = Path(os.getenv("JOBS_FILE") or ROOT.parent / "dataset/jobs_careers/jobs_careers.jsonl")
-app = FastAPI(title="Jobscope", docs_url="/api/docs")
+app = FastAPI(title="ondo", docs_url="/api/docs")
 engine = create_engine(os.getenv("DATABASE_URL") or f"sqlite:///{ROOT / 'notes.sqlite3'}")
 meta = MetaData()
 posts = Table("posts", meta, Column("id", Integer, primary_key=True),

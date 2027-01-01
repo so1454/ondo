@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#161720"/><path stroke="white" stroke-width="4" d="M9 24V15m7 9V11m7 13V6"/><circle cx="9" cy="9" r="2" fill="#bbb4ff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>ondo</title>
+<rect width="64" height="64" rx="16" fill="#111116"/>
+<path transform="translate(-15.1 14.9) scale(.15)" fill="#fff" d="M154 218V150C154 101 184 61 231 61C275 61 295 94 310 127C324 160 341 174 374 174C404 174 425 155 425 130C425 115 418 108 404 108C385 108 373 119 370 139C365 179 318 151 324 124C332 83 368 59 405 59C423 59 418 61 425 64V24C425 -7 474 -7 474 24V140C474 193 432 228 375 228C309 228 282 196 261 146C252 125 244 115 228 115C211 115 203 126 203 146V218Q203 222 199 222H158Q154 222 154 218Z"/>
+</svg>
