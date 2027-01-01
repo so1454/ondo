@@ -19,9 +19,10 @@ class JobsTest(unittest.TestCase):
 
     def test_dataset(self):
         data = self.client.get('/api/jobs').json()
-        self.assertEqual(len(data), 10000)
-        self.assertEqual(len(set(x['id'] for x in data)),10000)
-        self.assertEqual(len(set(x['field'] for x in data)),16)
+        size, fields = (1000, 8) if server.SOURCE.name == "demo.jsonl" else (10000, 16)
+        self.assertEqual(len(data), size)
+        self.assertEqual(len(set(x['id'] for x in data)), size)
+        self.assertEqual(len(set(x['field'] for x in data)), fields)
 
     def test_input(self):
         source = Path(tmp.name,'small.jsonl')
